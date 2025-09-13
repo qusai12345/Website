@@ -1,0 +1,20 @@
+[
+    {
+        "name" :  "Saphia",
+        "model": "Honda",
+        "type" : {
+            "four" : ["CRA1" , "SSA2"],
+            "Savik": ["ASS3" , "SAA4"]
+        },
+        "year" : 2025
+    },
+    {
+        "name" :  "BMW",
+        "model": "BMW",
+        "type" : {
+            "four" : ["ZARA" , "SSx"],
+            "Savik": ["Ssdf" , "SfgAA"]
+        },
+        "year" : 2020
+    }
+]

@@ -1,0 +1,213 @@
+
+ body {
+	background-image: url(images/KH3.jpg) ;
+   
+	background-repeat : no-repeat;
+	background-position: center center;
+	background-attachment: fixed;
+
+	-webkit-background-size: cover;
+	-moz-background-size: cover;
+	-o-background-size: cover;
+	background-size: cover;
+} 
+
+
+.we{
+	font-size: 50px;
+	color: rgb(255, 211, 144);
+	border: solid  8px rgb(255, 255, 255);
+	display:inline-block;
+	font-style: oblique;
+	padding: 2px;
+	margin-left: 30px;
+	margin-top: 100px;
+}
+
+#text1{
+	font-size: 35px;
+	color:rgb(255, 255, 255);
+	font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+	margin-top: 350px;
+	margin-left: 70px;
+	
+}
+
+
+
+
+
+
+/*---------------------mndslah----------------------------------*/
+
+
+
+
+.menu {
+/* Permalink - use to edit and share this gradient: https://colorzilla.com/gradient-editor/#ebf1f6+0,abd3ee+50,89c3eb+51,d5ebfb+100;Blue+Gloss+%234 */
+background: rgb(235,241,246); /* Old browsers */
+background: -moz-linear-gradient(-45deg,  rgba(235,241,246,1) 0%, rgba(171,211,238,1) 50%, rgba(137,195,235,1) 51%, rgba(213,235,251,1) 100%); /* FF3.6-15 */
+background: -webkit-linear-gradient(-45deg,  rgba(235,241,246,1) 0%,rgba(171,211,238,1) 50%,rgba(137,195,235,1) 51%,rgba(213,235,251,1) 100%); /* Chrome10-25,Safari5.1-6 */
+background: linear-gradient(135deg,  rgba(235,241,246,1) 0%,rgba(171,211,238,1) 50%,rgba(137,195,235,1) 51%,rgba(213,235,251,1) 100%); /* W3C, IE10+, FF16+, Chrome26+, Opera12+, Safari7+ */
+filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#ebf1f6', endColorstr='#d5ebfb',GradientType=1 ); /* IE6-9 fallback on horizontal gradient */
+
+	
+		
+		box-shadow: -1px 10px 3px rgba(255, 255, 255, 0.3);
+		width: 100%;
+		background-color: rgb(255, 251, 251);
+		color: rgb(7, 5, 5);
+	    height: 60px;
+	    position: fixed;
+	    left: 0;
+	    top: 0;
+	    border-top: 0;
+	    z-index: 100;
+
+	}
+
+
+.menu > ul{
+	margin: 0;
+	padding: 0;
+	float: left;
+	list-style-type: none;
+}	
+
+.menu > ul > li{
+	float: left;
+	
+}
+
+.menu-item{
+	display: inline-block;
+	padding: 15px 110px;
+    height: 30px;
+    line-height: 30px;
+    color: rgb(2, 2, 2);
+    text-decoration: none; 
+	font-size: 30px;
+}
+
+.menu-item:hover {
+
+
+	background-color: #d1eea2;
+	color: rgb(255, 255, 255);
+}
+
+/*--------------------- STYLING SUB -------------*/
+
+.sub-contect {
+
+	/* Permalink - use to edit and share this gradient: https://colorzilla.com/gradient-editor/#3f4c6b+0,3f4c6b+100;Blue+Grey+Flat */
+background: rgb(63,76,107); /* Old browsers */
+background: -moz-linear-gradient(top,  rgba(63,76,107,1) 0%, rgba(63,76,107,1) 100%); /* FF3.6-15 */
+background: -webkit-linear-gradient(top,  rgba(63,76,107,1) 0%,rgba(63,76,107,1) 100%); /* Chrome10-25,Safari5.1-6 */
+background: linear-gradient(to bottom,  rgba(63,76,107,1) 0%,rgba(63,76,107,1) 100%); /* W3C, IE10+, FF16+, Chrome26+, Opera12+, Safari7+ */
+filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#3f4c6b', endColorstr='#3f4c6b',GradientType=0 ); /* IE6-9 */
+
+	
+		 position: absolute;
+		 top: 60px;
+		 overflow: hidden;
+		 background-color: rgb(179, 62, 62);
+		 max-height: 0;
+		 font-size: 20px;
+	
+	
+	}
+	
+	.sub-contect a {
+	  
+	  color: #fff;
+	  text-decoration: none;
+	
+	}
+	
+	.sub-drop {
+	
+		padding: 0;
+	}
+	
+	
+	.sub-drop ul {
+	
+	  width: 100%;
+	  padding: 0;
+	  margin: 0;
+	  list-style-type: none;
+	
+	}
+	
+	.sub-drop ul li a {
+	
+		display: inline-block;
+		padding: 10px 48px;
+	}
+	
+	.sub-drop ul li:hover {
+	
+	/* Permalink - use to edit and share this gradient: https://colorzilla.com/gradient-editor/#1e5799+0,7db9e8+100&1+0,0+100;Blue+to+Transparent */
+background: -moz-linear-gradient(-45deg,  rgba(30,87,153,1) 0%, rgba(125,185,232,0) 100%); /* FF3.6-15 */
+background: -webkit-linear-gradient(-45deg,  rgba(30,87,153,1) 0%,rgba(125,185,232,0) 100%); /* Chrome10-25,Safari5.1-6 */
+background: linear-gradient(135deg,  rgba(30,87,153,1) 0%,rgba(125,185,232,0) 100%); /* W3C, IE10+, FF16+, Chrome26+, Opera12+, Safari7+ */
+filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#1e5799', endColorstr='#007db9e8',GradientType=1 ); /* IE6-9 fallback on horizontal gradient */
+
+	
+	}
+	
+
+	/*---------------------conroling--------------*/
+
+.menu-item:focus {
+
+   background-color: #ff0055;
+
+}
+.menu-item:focus ~ .sub-contect {
+
+  max-height: 400px;
+  transition: max-height 0.5s ease-in;
+/*chrom and safare (webkit)*/-webkit-transition: max-height 0.5s ease-in;
+/*ferfucs (moz)*/ -moz-transition: max-height 0.5s ease-in;
+
+}
+
+.menu ul li:hover  .sub-contect {
+
+  max-height: 400px;
+  overflow: visible;
+  transition: max-height 0.1s ease-in;
+  -webkit-transition: max-height 0.1s ease-in;
+  -moz-transition: max-height 0.1s ease-in;
+
+}
+
+#rmenu{
+
+  float: right;
+  
+}
+
+ul .sub-contect{
+	right: 150px;
+}
+
+
+ul #subx-menu{
+	position: absolute;
+	top: 110px;
+	right: 177px;
+	background: rgb(89, 132, 197);
+	overflow: hidden;
+	max-width: 0;
+}
+ .sub-drop ul li:hover > ul#subx-menu{
+ 	
+ 	max-width: 400px;
+ 	  transition: max-width 0.5s ease-in;
+      -webkit-transition: max-width 0.5s ease-in;
+      -moz-transition: max-width 0.5s ease-in;
+      /* btqdar thgleha tatla3 fg 3rt btgher width ala height */
+ } 

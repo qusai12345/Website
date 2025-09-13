@@ -1,0 +1,117 @@
+/*------------FLOAT-------------Z-INDEX-----------------*/
+
+body , html * {
+	margin: 0;
+	padding: 0;
+}
+
+
+body {
+	padding: 30px;
+}
+
+.fc {
+	float: bottom;
+	font-family: italic;
+	font-size: 80px;
+	text-align: center;
+	border: solid green  5px;
+	padding: 5px 50px ;
+
+
+	background-color: /* Permalink - use to edit and share this gradient: https://colorzilla.com/gradient-editor/#ffffff+0,ffffff+100&1+0,0+100;White+to+Transparent */
+
+background: -moz-linear-gradient(-45deg,  rgba(255,255,255,1) 0%, rgba(255,255,255,0) 100%); /* FF3.6-15 */
+background: -webkit-linear-gradient(-45deg,  rgba(255,255,255,1) 0%,rgba(255,255,255,0) 100%); /* Chrome10-25,Safari5.1-6 */
+background: linear-gradient(135deg,  rgba(255,255,255,1) 0%,rgba(255,255,255,0) 100%); /* W3C, IE10+, FF16+, Chrome26+, Opera12+, Safari7+ */
+filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#ffffff', endColorstr='#00ffffff',GradientType=1 ); /* IE6-9 fallback on horizontal gradient */
+
+     ;
+
+    color:#000;
+
+
+}
+
+.text {
+	font-family:italic;
+	font-size: 20px;
+	margin-left:260px;
+	border: solid #080902 5px;
+	display: inline-block;
+	padding: 20px;
+	margin-top: 60px;
+
+	background-color:
+
+	 /* Permalink - use to edit and share this gradient: https://colorzilla.com/gradient-editor/#fefcea+0,f1da36+100;Gold+3D */
+background: rgb(254,252,234); /* Old browsers */
+background: -moz-radial-gradient(center, ellipse cover,  rgba(254,252,234,1) 0%, rgba(241,218,54,1) 100%); /* FF3.6-15 */
+background: -webkit-radial-gradient(center, ellipse cover,  rgba(254,252,234,1) 0%,rgba(241,218,54,1) 100%); /* Chrome10-25,Safari5.1-6 */
+background: radial-gradient(ellipse at center,  rgba(254,252,234,1) 0%,rgba(241,218,54,1) 100%); /* W3C, IE10+, FF16+, Chrome26+, Opera12+, Safari7+ */
+filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#fefcea', endColorstr='#f1da36',GradientType=1 ); /* IE6-9 fallback on horizontal gradient */
+ 
+
+ ;
+
+}
+
+.css3{
+	margin-left: 120px;
+	padding-top: 50px;
+	background-size: 20px 50px;
+	padding-bottom: 20px;
+	
+}
+ 
+
+img{
+max-width: 720px;
+ width: expression(this.width > 720 ? 720: true);
+
+
+
+    padding-top:80px;  
+    width: 265px;
+	height: 180px;
+	overflow: hidden;
+	padding: 10px;
+	margin-left: 50px;
+	border: 2px solid White;
+	border-radius: 15px;
+	box-shadow: 2px 1px 10px rgba(0,0,0,0.6);
+}
+
+
+#img1{
+	z-index: 1;
+	position: relative;
+	left: 150px;
+	top: 200px;
+	margin-right: 150px;
+	text-align: center;
+	
+
+}
+
+
+#img2 {
+	z-index: 3;
+	position: relative;
+	margin-right: 150px;
+	text-align: center;
+	
+}
+
+
+#img3 {
+	z-index: 2;
+    position: relative;
+	left: 50px;
+	top: -50px;
+	margin-right: 150px;
+	text-align: center;
+	
+
+	
+}

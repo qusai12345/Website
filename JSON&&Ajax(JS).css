@@ -1,0 +1,81 @@
+/* تنسيق كامل الصفحة */
+#container{
+    width: 70%;
+    margin: 0 auto;
+    text-align: left;
+}
+
+#text{font-size: 40px;}
+
+/* تنسيق الزر */
+#zar{
+    padding: 10px 25px;
+    font-size: 30px;
+    background-color: crimson;
+    color: white;
+    cursor: pointer;
+    border: none;
+    float: right;
+    position: absolute;
+    top: 22px; 
+    left: 45%;
+}#zar:hover{
+    color: white;
+}#zar:active{
+    box-shadow: 0 0px #666;
+    transform: translateY(4px);
+}
+/* تنسيق الزر */
+#zar2{
+    padding: 10px 25px;
+    margin-top: 300px;
+    font-size: 30px;
+    background-color: rgb(20, 87, 220);
+    color: white;
+    cursor: pointer;
+    border: none;
+    float: right;
+    position: absolute;
+    top: 22px; 
+    left: 45%;
+}#zar2:hover{
+    color: white;
+}#zar2:active{
+    box-shadow: 0 0px #666;
+    transform: translateY(4px);
+}
+
+#zar22{
+    padding: 10px 25px;
+    font-size: 30px;
+    background-color: rgb(11, 217, 244);
+    color: white;
+    cursor: pointer;
+    border: none;
+    float: right;
+    position: absolute;
+    top: 22px; 
+    left: 45%;
+}#zar22:hover{
+    color: white;
+}#zar22:active{
+    box-shadow: 0 0px #666;
+    transform: translateY(4px);
+}
+
+/* تعطيل الزر */
+.hide{
+    cursor: not-allowed;
+    pointer-events: none;
+}
+
+.orange{color: orangered;}
+.red{
+    color: red;
+    font-size: 25px;
+}
+.green{color: green;}
+
+a{
+    text-decoration:none;
+  }

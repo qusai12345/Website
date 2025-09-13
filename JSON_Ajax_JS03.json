@@ -1,0 +1,20 @@
+[
+    {
+        "name" :  "Kia",
+        "model": "Siphia",
+        "type" : {
+            "four" : ["Sphai55" , "Kia12"],
+            "Savik": ["Optim" , "oKIa"]
+        },
+        "year" : 1999
+    },
+    {
+        "name" :  "Houda Avante",
+        "model": "MD",
+        "type" : {
+            "four" : ["MD3" , "MD5"],
+            "Savik": ["MDs" , "MMDD"]
+        },
+        "year" : 2019
+    }
+]

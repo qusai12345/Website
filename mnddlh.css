@@ -1,0 +1,271 @@
+* , body , html {
+   margin: 0;
+   padding: 1px;
+   font: 1.02em "Open Sans" , sans-serif;
+}
+
+body {
+
+	background-image: url('images/KH2.jpg'); 
+}
+
+
+
+/*---------------------------------------------------------*/
+.menu {
+
+/* Permalink - use to edit and share this gradient: https://colorzilla.com/gradient-editor/#7d7e7d+0,0e0e0e+100;Black+3D */
+background: #7d7e7d; /* Old browsers */
+background: -moz-linear-gradient(-45deg,  #7d7e7d 0%, #0e0e0e 100%); /* FF3.6-15 */
+background: -webkit-linear-gradient(-45deg,  #7d7e7d 0%,#0e0e0e 100%); /* Chrome10-25,Safari5.1-6 */
+background: linear-gradient(135deg,  #7d7e7d 0%,#0e0e0e 100%); /* W3C, IE10+, FF16+, Chrome26+, Opera12+, Safari7+ */
+filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#7d7e7d', endColorstr='#0e0e0e',GradientType=1 ); /* IE6-9 fallback on horizontal gradient */
+    
+    box-shadow: -1px 10px 3px rgba(0,0,0,0.3);
+	width: 100%;
+	background-color: #333;
+	color: #fff;
+	height: 60px;
+	position: fixed;
+	left: 0;
+	top: 0;
+	border-top: 0;
+	z-index: 100;
+
+}
+
+.menu #logo {
+  
+   float: left;
+   height: 30px;
+   padding: 15px 30px;
+   font-size: 1.2em;
+   line-height: 30px;
+
+}
+
+.menu > ul {
+  
+   margin: 0;
+   padding: 0;
+   float: left;
+   list-style-type: none;
+}
+
+.menu > ul > li {
+    
+    float: left;
+}
+
+.menu-item {
+
+  display: inline-block;
+  padding: 15px 60px;
+  height: 30px;
+  line-height: 30px;
+  color: #fff;
+ text-decoration: none; 
+
+}
+
+.menu-item:hover {
+
+
+	background-color: #ff0055;
+	color: #000;
+}
+
+
+
+
+/*--------------------- STYLING SUB -------------*/
+
+.sub-contect {
+
+/* Permalink - use to edit and share this gradient: https://colorzilla.com/gradient-editor/#b4ddb4+0,83c783+17,52b152+33,008a00+67,005700+83,002400+100;Green+3D+%231 */
+background: #b4ddb4; /* Old browsers */
+background: -moz-linear-gradient(left,  #b4ddb4 0%, #83c783 17%, #52b152 33%, #008a00 67%, #005700 83%, #002400 100%); /* FF3.6-15 */
+background: -webkit-linear-gradient(left,  #b4ddb4 0%,#83c783 17%,#52b152 33%,#008a00 67%,#005700 83%,#002400 100%); /* Chrome10-25,Safari5.1-6 */
+background: linear-gradient(to right,  #b4ddb4 0%,#83c783 17%,#52b152 33%,#008a00 67%,#005700 83%,#002400 100%); /* W3C, IE10+, FF16+, Chrome26+, Opera12+, Safari7+ */
+filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#b4ddb4', endColorstr='#002400',GradientType=1 ); /* IE6-9 */
+
+
+     position: absolute;
+     top: 60px;
+     overflow: hidden;
+     background-color: #333;
+     max-height: 0;
+
+
+}
+
+.sub-contect a {
+  
+  color: #fff;
+  text-decoration: none;
+
+}
+
+.sub-drop {
+
+	padding: 0;
+}
+
+.sub-drop ul {
+
+  width: 100%;
+  padding: 0;
+  margin: 0;
+  list-style-type: none;
+
+}
+
+.sub-drop ul li a {
+
+	display: inline-block;
+	padding: 10px 48px;
+}
+
+.sub-drop ul li:hover {
+
+/* Permalink - use to edit and share this gradient: https://colorzilla.com/gradient-editor/#f0b7a1+0,8c3310+50,752201+51,bf6e4e+100;Brown+Gloss */
+background: #f0b7a1; /* Old browsers */
+background: -moz-linear-gradient(left,  #f0b7a1 0%, #8c3310 50%, #752201 51%, #bf6e4e 100%); /* FF3.6-15 */
+background: -webkit-linear-gradient(left,  #f0b7a1 0%,#8c3310 50%,#752201 51%,#bf6e4e 100%); /* Chrome10-25,Safari5.1-6 */
+background: linear-gradient(to right,  #f0b7a1 0%,#8c3310 50%,#752201 51%,#bf6e4e 100%); /* W3C, IE10+, FF16+, Chrome26+, Opera12+, Safari7+ */
+filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#f0b7a1', endColorstr='#bf6e4e',GradientType=1 ); /* IE6-9 */
+
+
+   background-color: #ff0055;
+
+
+}
+
+
+
+
+/*---------------------conroling--------------*/
+
+
+.menu-item:focus {
+
+   background-color: #ff0055;
+
+}
+.menu-item:focus ~ .sub-contect {
+
+  max-height: 400px;
+  transition: max-height 0.5s ease-in;
+/*chrom and safare (webkit)*/-webkit-transition: max-height 0.5s ease-in;
+/*ferfucs (moz)*/ -moz-transition: max-height 0.5s ease-in;
+
+}
+
+.menu ul li:hover  .sub-contect {
+
+  max-height: 400px;
+  overflow: visible;
+  transition: max-height 0.5s ease-in;
+  -webkit-transition: max-height 0.5s ease-in;
+  -moz-transition: max-height 0.5s ease-in;
+
+}
+
+#rmenu{
+
+  float: right;
+  
+}
+
+
+
+
+/*---------------imges--------------------------*/
+
+.myimg {
+
+  padding-top: 20px;
+  margin-left: 420px;
+ /*  display: none; ighfah coud , image */
+
+}
+.myimg img {
+
+	border: 2px solid #999 ; 
+	box-shadow: -1px 15px 1px grey;
+}
+
+
+
+/*----------------text------------------------*/
+
+
+.sometext {
+
+padding-top: 30px;
+font-size:2em;
+text-align: center;
+font-weight: bold; 
+padding-top: 100px;
+
+}
+
+.sometext span {
+
+font-weight: bold; 
+color: red;
+
+}
+.sometext samp {
+
+
+color:white;
+
+}
+
+
+#textq {
+
+  font-size: 30px;
+  text-align: center;
+  text-decoration: inherit;
+
+}
+/*-------------sub-sub-menu-----------------*/
+ul #subx-menu{
+	position: absolute;
+	top: 110px;
+	right: 200px;
+	background: #333;
+	overflow: hidden;
+	max-width: 0;
+}
+ .sub-drop ul li:hover > ul#subx-menu{
+ 	
+ 	max-width: 400px;
+ 	  transition: max-width 0.5s ease-in;
+      -webkit-transition: max-width 0.5s ease-in;
+      -moz-transition: max-width 0.5s ease-in;
+      /* btqdar thgleha tatla3 fg 3rt btgher width ala height */
+ } 
+
+
+ /*------------------------------SUB DROP------------------------------------------------*/
+
+
+ .sub-drop > ul {
+
+   visibility: hidden;
+   opacity: 0;
+ }
+
+ .menu ul li:hover  .sub-drop >ul {
+
+   visibility: visible;
+   opacity: 1;
+   transition: visibility 0s , opacity 0.3s ease-in;
+
+
+}
+
+/*-------------------Thank you-- god bay------------------------------------------------------*/

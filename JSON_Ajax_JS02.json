@@ -1,0 +1,20 @@
+[
+    {
+        "name" :  "Hardi",
+        "model": "Hardi22",
+        "type" : {
+            "four" : ["hard55" , "ssd5"],
+            "Savik": ["ss55" , "SssAA"]
+        },
+        "year" : 2022
+    },
+    {
+        "name" :  "Marcedis",
+        "model": "S22",
+        "type" : {
+            "four" : ["Binz" , "55sB"],
+            "Savik": ["Sa33" , "SSA33"]
+        },
+        "year" : 2011
+    }
+]

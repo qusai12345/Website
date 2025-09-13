@@ -1,0 +1,70 @@
+:root{
+    /*Create variable in CSS*/
+    --color-primary:#ee5057;
+    --color-text:#898989;
+
+    --font-primary:'Open Sans', Helvetica, Arial,sans-serif;
+    --font-bold:700;
+    --font-light:400;
+    --font-size-text:13px;
+    --font-size-title:20px;
+    --font-size-section-title:48px;
+
+    --size-primary:35px;
+
+    --margin-primary:var(--size-primary);
+    --padding-primary:var(--size-primary);
+
+    --height-primary:120px;
+
+}
+
+h1{
+    font-family: var(--font-primary);
+    font-weight: var(--font-light);
+}
+
+@media (min-width :920px) {
+    .navbar{
+        height: var(--height-primary);
+    }
+    
+    .navbar .level.nav-link{
+        padding: calc(var(--padding-primary)*2); 
+        font-size: var(--font-size-title);
+    }
+    
+    .navbar .level.nav-link:hover{
+        background-color: aliceblue;
+        height: var(--height-primary);
+        color: black;
+    }
+}
+
+.search-form{
+    background-color: rgb(255, 255, 255);
+    width: 400px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: var(--padding-primary);
+    display: none;
+}
+
+.about{
+    font-size: 60px;
+    color: white;
+    display: block;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+
+.InputLogin{
+    background-color: rgb(93, 32, 32);
+    width: 400px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    padding: var(--padding-primary);
+}
+

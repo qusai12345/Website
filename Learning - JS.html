@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Advanced JavaScript</title>
+</head>
+<body>
+    <div id="dome"></div>
+    <script>
+    function bubbleSort(arr){
+        let n = arr.length;
+        let swapped;
+
+        for(let i= 0; i< n-1; i++){
+
+            swapped = false;
+
+            for(let j =0; j < n-1-i; j++){
+                if(arr[j] > arr[j + 1]){
+                    let temp = arr[j];
+                    arr[j] = arr[j+1];
+                    arr[j+1]=temp;
+
+                    swapped = true;
+                }
+            }
+            if(!swapped) break;
+        }
+        return arr;
+    }
+    let arrr=[9,5,10,1];
+    document.getElementById("dome").innerHTML +="Array = {" + arrr + " }" + "<br>";
+    document.getElementById("dome").innerHTML +="Array Sort = {" + bubbleSort(arrr) + "} <br>";
+    </script>
+</body>
+</html>
